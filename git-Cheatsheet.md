@@ -1,6 +1,8 @@
 # The git Cheatsheet
 will help with various things you have to do to do things well! :+1:
 
+***
+
 ### Merging master into a feature branch
 1. Make sure your local changes are committed, gotten rid of, or stashed
 2. **git checkout master**
@@ -15,3 +17,4 @@ will help with various things you have to do to do things well! :+1:
 
 ### Pushing a local branch to the remote repo
 1. **git push -u origin my-feature-branch**
+2. Any subsequent pushes can just be done with **git push** or **git push origin my-feature-branch** as long as you used the -u flag the first time
