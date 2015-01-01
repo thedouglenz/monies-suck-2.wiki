@@ -21,5 +21,6 @@ will help with various things you have to do to do things well! :+1:
 
 ### Deleting a local branch
 Deleting a local branch is a fair thing to do once the branch has been merged into master. If you have local branches that, for instance, already went through a pull request and were merged, they probably were already deleted on the remote side so it makes sense to delete it locally. Also, if you failed completely at a task on your feature branch and want to blow it to smithereens, you may find yourself in a place in life where deleting a branch is the best solution.
+
 1. To delete a local branch, **git branch -d my-feature-branch**
 2. If it has not been fully merged into master, you'll get an error and instructions on how to delete the branch anyway. Fully merged branches won't error on delete.
