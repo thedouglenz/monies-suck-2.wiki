@@ -4,7 +4,9 @@ will help with various things you have to do to do things well! :+1:
 ***
 
 ### Merging master into a feature branch
-1. Make sure your local changes are committed, gotten rid of, or stashed
+When you're working on a feature branch and new changes are made on master, you will occasionally want to merge master --> my-feature-branch. 
+
+1. Make sure any of your local changes are committed, stashed, or not being tracked because they aren't supposed to be committed
 2. **git checkout master**
 3. **git pull**
 4. **git checkout my-feature-branch**
