@@ -15,9 +15,13 @@ When you're working on a feature branch and new changes are made on master, you 
 7. All the changes from master will be applied to your feature branch. If a conflict occurs, you will be told so. Stay in the branch and bring up the conflicting files in your fav text editor and keep the good parts. Then commit again.
 
 ### Creating a new branch for an issue you're working on
+If you start a new feature or change, create a branch for it. You usually want to branch of the latest node in master so do a **git pull** on master first and then use the following command:
+
 1. **git checkout -b my-feature-branch**
 
 ### Pushing a local branch to the remote repo
+Sometimes you will want to push what you've been working on from your local repo to the remote one either for a sense of comfort, to work on it from another machine or to impress your colleagues with what you've done so far.
+
 1. **git push -u origin my-feature-branch**
 2. Any subsequent pushes can just be done with **git push** or **git push origin my-feature-branch** as long as you used the -u flag the first time
 
@@ -26,3 +30,9 @@ Deleting a local branch is a fair thing to do once the branch has been merged in
 
 1. To delete a local branch, **git branch -d my-feature-branch**
 2. If it has not been fully merged into master, you'll get an error and instructions on how to delete the branch anyway. Fully merged branches won't error on delete.
+
+### Resetting a file to its state when the last commit was made
+Sometimes you want to recover the version of the file you started with since the last commit and throw away all your changes thus far.
+
+1. **git checkout -- your_file**
+
