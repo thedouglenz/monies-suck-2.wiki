@@ -36,3 +36,11 @@ Sometimes you want to recover the version of the file you started with since the
 
 1. **git checkout -- your_file**
 
+### Making changes on someone else's branch
+Other people will push their local branches to the remote repo with work they have done. If you get the OK from them, you can checkout their branch and make changes that help them. This is also good for two people collaboration on one new feature.
+
+1. **git checkout other-persons-branch-name**
+2. Make your change
+3. **git add <necessary file 1> <necessary file 2> < necessary file n>**
+4. **git commit -m "Changed X and Y"**
+5. **git push origin other-persons-branch-name** or just **git push**
