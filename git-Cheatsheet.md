@@ -41,6 +41,6 @@ Other people will push their local branches to the remote repo with work they ha
 
 1. **git checkout other-persons-branch-name**
 2. Make your change
-3. **git add [necessary file 1] [necessary file 2] [ necessary file n]**
+3. **git add [necessary file 1] [necessary file 2] ... [ necessary file n]**
 4. **git commit -m "Changed X and Y"**
 5. **git push origin other-persons-branch-name** or just **git push**
